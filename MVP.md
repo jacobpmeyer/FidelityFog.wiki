@@ -1,5 +1,7 @@
 # MVP
 
+FidelityFog is a clone of the popular music and audio service SoundCloud. FidelityFog allows users to upload and share their own music with the world.
+
 ***
 
 ## 1. New account creation, sign in, guest/demo sign in (2 days)
