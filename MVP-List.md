@@ -1,4 +1,4 @@
-# MVP
+# MVP List
 
 FidelityFog is a clone of the popular music and audio service SoundCloud. FidelityFog allows users to upload and share their own music with the world.
 
