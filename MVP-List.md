@@ -29,7 +29,6 @@ FidelityFog is a clone of the popular music and audio service SoundCloud. Fideli
 
 ## 4. Comments (1 day)
 * Users can comment on songs, while signed in
-* Users can leave comments to comments
 
 ***
 
