@@ -22,15 +22,13 @@
 |---------------|-----------|:------------------------------:|
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null                       |
-| `artist_name' | string    | not null                       |
-| `artist_id`   | integer   | not null, indexed              |
+| `artist_name` | string    | not null                       |
+| `artist_id`   | integer   | not null, indexed, foreign key |
 | `description` | text      |                                |
-| `user_id`     | integer   | not null, indexed, foreign key |
 | `created at`  | integer   | not null                       |
 | `updated at`  | integer   | not null                       |
 * index on `artist_id`
-* index on `user_id`
-* `user_id` references `users`
+* `artist_id` references `users`
 
 ### `comments`
 | column name  | data type | details                        |
