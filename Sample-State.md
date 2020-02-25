@@ -9,7 +9,7 @@
                 email: "flume@flume.com",
                 gender: "Male",
                 age: 28,
-                bio: "Australian EDM producer/performer,
+                bio: "Australian EDM producer/performer",
                 tracksIds: [1, 2, 3]
               },
               2: {
