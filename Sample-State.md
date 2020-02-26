@@ -44,29 +44,29 @@
               1: {
                 id: 1,
                 title: "Is It Cold in the Water?",
-                artist_name: "flume",
-                artist_id: 1,
+                artistName: "flume",
+                artistId: 1,
                 description: "A remix of the Sophie track of the same name that is as beautiful as it is haunting. Ft Eprom"
               },
               4: {
                 id: 4,
                 title: "JUMP",
-                artist_name: "droeloe",
-                artist_id: 2,
+                artistName: "droeloe",
+                artistId: 2,
                 description: "A bass heavy dance track you can't help but smile to"
               },
               7: {
                 id: 7,
                 title: "1999",
-                artist_name: "charlixcx",
-                artist_id: 3,
+                artistName: "charlixcx",
+                artistId: 3,
                 description: "A fun pop track reminiscing about the innocence of childhood"
               },
               10: {
                 id: 10,
                 title: "Rose's Thorn",
-                artist_name: "tokimonsta",
-                artist_id: 4,
+                artistName: "tokimonsta",
+                artistId: 4,
                 descpition: "A chill track to study to"
               }
             },
@@ -74,20 +74,20 @@
               1: {
                 id: 1
                 body: "JUMP WITH ME" 
-                track_id: 4
-                user_id: 90
+                trackId: 4
+                userId: 90
               }
               2: {
                 id: 2
                 body: "I'm not crying, you are!" 
-                track_id: 1
-                user_id: 91
+                trackId: 1
+                userId: 91
               }
               3: {
                 id: 3
                 body: "A simpler time" 
-                track_id: 7
-                user_id: 92
+                trackId: 7
+                userId: 92
               }
             }
           },
