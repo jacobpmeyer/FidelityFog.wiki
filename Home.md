@@ -4,7 +4,7 @@ FidelityFog is a clone of the popular audio streaming application, SoundCloud. F
 
 # FidelityFog
 
-* [Live App](#)
+* [Live App](https://fidelityfog.herokuapp.com)
 * [MVP List](https://github.com/jacobpmeyer/FidelityFog/wiki/MVP-List)
 * [Schema](https://github.com/jacobpmeyer/FidelityFog/wiki/Schema)
 * [Sample State](https://github.com/jacobpmeyer/FidelityFog/wiki/Sample-State)
